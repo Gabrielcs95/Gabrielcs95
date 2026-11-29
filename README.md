@@ -1,38 +1,39 @@
-#  Olá, eu sou o Gabriel da Silva Costa! 👋
+# Olá, eu sou o Gabriel Costa! 👋
 
-Sou um Tecnólogo em Gestão de Tecnologia da Informação (GTI) apaixonado por otimizar processos, reduzir trabalhos manuais e garantir a qualidade do software. 
+**QA Júnior | Automação de Testes com Python, Playwright e Pytest**
 
-Com 8 anos de vivência em ambientes de produção industrial, desenvolvi uma visão crítica para gargalos e ineficiências. Hoje, aplico essa bagagem na área de **Automação de Processos (RPA)** e **QA Automation**, desenvolvendo robôs, integrações e scripts inteligentes. Meu próximo passo acadêmico é uma especialização em Inteligência Artificial, unindo a automação com a tomada de decisão baseada em dados.
+Tecnólogo em Gestão de Tecnologia da Informação, com 8 anos na indústria de manufatura, onde aprendi na prática o que é um processo que precisa funcionar sem falhas. Hoje aplico essa mentalidade para testar sistemas e automatizar rotinas. Meu próximo passo acadêmico é uma especialização em Inteligência Artificial.
+
+🎯 **Objetivo:** minha primeira oportunidade como QA Júnior ou Analista de Testes.
 
 ## 🚀 O que eu faço
-- 🤖 **RPA & Web Scraping:** Desenvolvimento de robôs para navegação, manipulação de DOM e extração de dados usando Python (Selenium, PyAutoGUI) e UiPath.
-- ⚙️ **Automação de Fluxos de Trabalho (Workflow):** Criação de integrações e orquestração de processos utilizando n8n, Webhooks e APIs (Flask).
-- 📊 **Engenharia de Dados Básica:** Tratamento, limpeza e estruturação de dados em planilhas e relatórios utilizando Pandas e OpenPyXL.
-- 🎯 **Qualidade e Resiliência:** Criação de rotinas com tratamento de exceções robusto e automação de cadastros complexos.
+- 🧪 **Automação de testes (QA):** testes web com Python, Playwright e Pytest, usando Page Object Model, casos de teste documentados e integração contínua com GitHub Actions.
+- 🤖 **Automação de processos (RPA):** robôs com Python, Selenium e Pandas para eliminar tarefas repetitivas e extrair dados, com tratamento de exceções e esperas explícitas.
+- ⚙️ **Integrações e APIs:** APIs em Flask e fluxos com n8n, Webhooks e IA generativa.
+- 📊 **Tratamento de dados:** limpeza e estruturação de dados e relatórios com Pandas e OpenPyXL.
 
 ## 🛠️ Tecnologias e Ferramentas
 
-**Linguagens & Frameworks:**
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white) ![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white) ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white) 
+**Testes & QA:**
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white) ![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge&logo=playwright&logoColor=white) ![Pytest](https://img.shields.io/badge/Pytest-0A9EDC?style=for-the-badge&logo=pytest&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
 
-**RPA & Automação:**
-![Selenium](https://img.shields.io/badge/Selenium-43B02A?style=for-the-badge&logo=selenium&logoColor=white) ![UiPath](https://img.shields.io/badge/UiPath-FA4616?style=for-the-badge&logo=uipath&logoColor=white) ![n8n](https://img.shields.io/badge/n8n-FF6D5A?style=for-the-badge&logo=n8n&logoColor=white)
+**RPA, APIs & Integrações:**
+![Selenium](https://img.shields.io/badge/Selenium-43B02A?style=for-the-badge&logo=selenium&logoColor=white) ![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white) ![n8n](https://img.shields.io/badge/n8n-FF6D5A?style=for-the-badge&logo=n8n&logoColor=white) ![UiPath](https://img.shields.io/badge/UiPath-FA4616?style=for-the-badge&logo=uipath&logoColor=white)
 
 **Dados & Ferramentas:**
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white) ![VS Code](https://img.shields.io/badge/VS_Code-0078D4?style=for-the-badge&logo=visual%20studio%20code&logoColor=white)
 
-*(Obs: Tenho também uma base sólida em OOP, PHP, HTML e CSS, o que me permite transitar bem por diferentes estruturas web na hora de automatizar testes ou mapear seletores).*
+Também tenho noções de SQL, HTML, CSS, PHP e Java, o que ajuda a mapear seletores e entender a estrutura das aplicações que testo.
 
 ## 📈 Projetos em Destaque
 
-- 🔗 **[Leads Sentinel](https://github.com/Gabrielcs95/leads-sentinel-ai):** Arquitetura construída com uma API Flask e fluxos no n8n para processamento automatizado e roteamento de leads.
-- 🛒 **[Robô de Extração RPA na Amazon](https://github.com/Gabrielcs95/robo-extracao-amazon-rpa):** Automação construída com Selenium e Pandas, utilizando esperas dinâmicas (WebDriverWait) para garantir resiliência durante a extração e estruturação em Excel.
-- 🏢 **[Monitor Fiscal & KYB](https://github.com/Gabrielcs95/monitor-fiscal):** Robô de consulta para extração de dados de regularidade fiscal (FGTS) de empresas.
-- 📁 **[Coleção de Automações com Python](https://github.com/Gabrielcs95/minha-jornada-RPA):** Repositório com diversos scripts modulares para preenchimento de formulários seguros, geração de certificados em Word e manipulação de planilhas.
+- 🧪 **[robo-qa-ecommerce](https://github.com/Gabrielcs95/robo-qa-ecommerce):** testes funcionais automatizados no SauceDemo com Python, Playwright e Pytest, usando Page Object Model. Inclui casos de teste documentados (TC-001 a TC-003) e pipeline de CI com GitHub Actions.
+- 🔗 **[Leads Sentinel](https://github.com/Gabrielcs95/leads-sentinel-ai):** API em Flask integrada ao n8n e IA para captura, triagem e roteamento automático de leads, com validação de entradas e tratamento de erros.
+- 🛒 **[Robô de Extração na Amazon](https://github.com/Gabrielcs95/robo-extracao-amazon-rpa):** automação com Selenium e Pandas, usando WebDriverWait e try/except para garantir resiliência, com dados estruturados em Excel.
+- 🏢 **[Monitor Fiscal](https://github.com/Gabrielcs95/monitor-fiscal):** robôs de consulta de regularidade fiscal (CNDT e FGTS) com persistência em SQLite.
+- 📁 **[Coleção de Automações com Python](https://github.com/Gabrielcs95/minha-jornada-RPA):** scripts modulares para preenchimento de formulários, geração de certificados em Word e manipulação de planilhas.
 
-### 📫 Como me encontrar
-<a href="www.linkedin.com/in/gabriel-costa95" target="_blank"><img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" target="_blank"></a> 
-<a href="mailto:gabrielcosta1817@gmail.com"><img src="https://img.shields.io/badge/-Gmail-%23333?style=for-the-badge&logo=gmail&logoColor=white" target="_blank"></a>
+## 📫 Como me encontrar
 
----
-*"A tecnologia move o mundo, mas a automação o faz girar mais rápido."*
+<a href="https://www.linkedin.com/in/gabriel-costa95" target="_blank"><img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white"></a>
+<a href="mailto:gabrielcosta1817@gmail.com"><img src="https://img.shields.io/badge/-Gmail-%23333?style=for-the-badge&logo=gmail&logoColor=white"></a>
